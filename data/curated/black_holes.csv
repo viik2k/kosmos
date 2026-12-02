@@ -1,0 +1,53 @@
+name,kind,ra_deg,dec_deg,distance_ly,redshift,mass_msun,host,constellation,note,ref
+Cygnus X-1,stellar,299.59032,35.20161,7240,,21.2,Milky Way,Cygnus,HMXB; radio parallax,Miller-Jones+2021 Science 371 1046
+V404 Cygni,stellar,306.01594,33.86721,7800,,9,Milky Way,Cygnus,LMXB; radio parallax distance,Miller-Jones+2009 ApJ 706 L230; Khargharia+2010 ApJ 716 1105
+A0620-00 (V616 Mon),stellar,95.68559,-0.34564,3460,,6.61,Milky Way,Monoceros,LMXB,Cantrell+2010 ApJ 710 1127
+GRS 1915+105,stellar,288.79815,10.94581,28000,,12.4,Milky Way,Aquila,microquasar; radio parallax,Reid+2014 ApJ 796 2
+GRO J1655-40,stellar,253.50059,-39.84577,10400,,5.4,Milky Way,Scorpius,disputed: distance 3.2 kpc (jets) vs <1.7 kpc (Foellmi+2006); mass 5.4-6.3,Hjellming & Rupen 1995 Nature 375 464; Beer & Podsiadlowski 2002 MNRAS 331 351
+XTE J1118+480,stellar,169.54497,48.03675,5610,,7.5,Milky Way,Ursa Major,high-latitude LMXB; mass 6.9-8.5 across studies,Gelino+2006 ApJ 642 438; Khargharia+2013 AJ 145 21
+Gaia BH1,stellar,262.17124,-0.58098,1570,,9.62,Milky Way,Ophiuchus,dormant; astrometric binary with a Sun-like star; nearest known BH,El-Badry+2023 MNRAS 518 1057
+Gaia BH2,stellar,207.56978,-59.23898,3780,,8.94,Milky Way,Centaurus,dormant; red-giant companion,El-Badry+2023 MNRAS 521 4323
+Gaia BH3,stellar,294.82796,14.93167,1920,,32.7,Milky Way,Aquila,dormant; most massive known stellar BH in the Galaxy,Gaia Collab. (Panuzzo+) 2024 A&A 686 L2
+MAXI J1820+070,stellar,275.09143,7.18536,9650,,8.48,Milky Way,Ophiuchus,LMXB; radio parallax,Atri+2020 MNRAS 493 L81; Torres+2020 ApJL 893 L37
+V4641 Sgr,stellar,274.84014,-25.40718,20200,,6.4,Milky Way,Sagittarius,LMXB,MacDonald+2014 ApJ 784 2
+4U 1543-47 (IL Lup),stellar,236.78449,-47.66952,24500,,9.4,Milky Way,Lupus,LMXB; mass 8.4-10.4,Orosz+1998 ApJ 499 375; Jonker & Nelemans 2004 MNRAS 354 355
+GX 339-4,stellar,255.70578,-48.78975,26100,,,Milky Way,Ara,disputed: distance 6-15 kpc; mass only bounded (2.3-9.5),Heida+2017 ApJ 846 132
+Nova Muscae 1991 (GU Mus),stellar,171.61082,-68.67580,16100,,11,Milky Way,Musca,LMXB,Wu+2016 ApJ 825 46
+XTE J1550-564,stellar,237.74443,-56.47646,14300,,9.1,Milky Way,Norma,LMXB,Orosz+2011 ApJ 730 75
+LMC X-1,stellar,84.91179,-69.74320,162000,,10.91,LMC,Dorado,HMXB; distance = LMC,Orosz+2009 ApJ 697 573; Pietrzynski+2019 Nature 567 200
+LMC X-3,stellar,84.73597,-64.08425,162000,,6.98,LMC,Dorado,HMXB; distance = LMC,Orosz+2014 ApJ 794 154
+M33 X-7,stellar,23.39221,30.53647,2740000,,15.65,M33,Triangulum,eclipsing HMXB; disputed: Ramachandran+2022 revise mass to ~11.4,Orosz+2007 Nature 449 872; Ramachandran+2022 A&A 667 A77
+Omega Centauri IMBH,imbh,201.69683,-47.47958,17700,,8200,Omega Centauri (NGC 5139),Centaurus,mass is a lower limit from fast-moving stars; models favour ~4e4,Haberle+2024 Nature 631 285
+HLX-1,imbh,17.61783,-46.07286,310000000,,20000,ESO 243-49,Phoenix,hyperluminous X-ray source; z=0.0224; mass range 1e4-1e5,Farrell+2009 Nature 460 73; Webb+2012 Science 337 554
+NGC 4395 nucleus,imbh,186.45360,33.54686,14000000,,10000,NGC 4395,Canes Venatici,disputed: ~1e4 (Woo+2019) vs 3.6e5 (Peterson+2005),Woo+2019 Nat Astron 3 755
+Sagittarius A*,smbh,266.41682,-29.00782,27000,,4297000,Milky Way,Sagittarius,S-star orbits; EHT image 2022,GRAVITY Collab. 2022 A&A 657 L12
+M31*,smbh,10.68471,41.26875,2480000,,140000000,M31 (Andromeda),Andromeda,Cepheid distance 761 kpc (Li+2021),Bender+2005 ApJ 631 280
+M32 nucleus,smbh,10.67427,40.86517,2480000,,2500000,M32,Andromeda,distance taken = M31,van den Bosch & de Zeeuw 2010 MNRAS 401 1770
+M87*,smbh,187.70593,12.39112,54800000,,6500000000,M87,Virgo,first EHT image (2019); gas-dynamics gives ~3.5e9,EHT Collab. 2019 ApJL 875 L6
+Centaurus A nucleus,smbh,201.36506,-43.01911,12400000,,55000000,NGC 5128,Centaurus,mass 5.5+/-3.0e7,Cappellari+2009 MNRAS 394 660; Harris+2010 PASA 27 457
+M81 nucleus,smbh,148.88822,69.06530,11800000,,65000000,M81,Ursa Major,,Devereux+2003 AJ 125 1226; Freedman+1994 ApJ 427 628
+M104 nucleus,smbh,189.99763,-11.62305,31100000,,660000000,M104 (Sombrero),Virgo,,Jardel+2011 ApJ 739 21; McQuinn+2016 AJ 152 144
+NGC 4258 nucleus,smbh,184.74008,47.30372,24700000,,40000000,NGC 4258 (M106),Canes Venatici,water-maser disk; geometric distance anchor,Reid+2019 ApJL 886 L27; Humphreys+2013 ApJ 775 13
+NGC 1068 nucleus,smbh,40.66962,-0.01329,45700000,,8000000,NGC 1068 (M77),Cetus,Seyfert 2; maser mass; disputed distance 10-14 Mpc,Lodato & Bertin 2003 A&A 398 517
+NGC 4889 nucleus,smbh,195.03374,27.97702,333000000,,21000000000,NGC 4889,Coma Berenices,Coma cluster BCG; z=0.0217; mass range 0.6-3.7e10,McConnell+2011 Nature 480 215
+NGC 1277 nucleus,smbh,49.96452,41.57359,232000000,,4900000000,NGC 1277,Perseus,relic galaxy in Perseus; disputed: originally 1.7e10 (van den Bosch+2012),Walsh+2016 ApJ 817 2
+Holm 15A nucleus,smbh,10.46025,-9.30317,,0.055,40000000000,Holm 15A (Abell 85 BCG),Cetus,largest dynamically measured BH mass,Mehrgan+2019 ApJ 887 195
+3C 273,smbh,187.27792,2.05239,,0.158,260000000,3C 273,Virgo,first quasar identified; GRAVITY spectroastrometry,GRAVITY Collab. 2018 Nature 563 657
+OJ 287,smbh,133.70365,20.10851,,0.306,18350000000,OJ 287,Cancer,disputed: primary in binary-BH flare model; Komossa+2023 argue ~1e8,Dey+2018 ApJ 866 11
+TON 618,smbh,187.10402,31.47712,,2.219,66000000000,TON 618 (quasar),Canes Venatici,C IV virial estimate; large systematic uncertainty,Shemmer+2004 ApJ 614 547
+S5 0014+81,smbh,4.28531,81.58559,,3.366,40000000000,S5 0014+81 (blazar),Cepheus,accretion-disc fit; earlier larger values assumed no beaming,Ghisellini+2010 MNRAS 405 387
+J0529-4351,smbh,82.31586,-43.86446,,3.962,17000000000,SMSS J052915.80-435152.0,Pictor,most luminous known quasar; Mg II virial mass,Wolf+2024 Nat Astron 8 520
+Phoenix A,smbh,356.18300,-42.71960,,0.596,100000000000,Phoenix Cluster BCG,Phoenix,indirect estimate only; highly uncertain,Brockamp+2016 A&A 585 A153
+GN-z11,smbh,189.10608,62.24206,,10.603,1600000,GN-z11,Ursa Major,AGN interpretation debated,Maiolino+2024 Nature 627 59
+M60 nucleus,smbh,190.91655,11.55269,53800000,,4500000000,M60 (NGC 4649),Virgo,,Shen & Gebhardt 2010 ApJ 711 484
+NGC 3115 nucleus,smbh,151.30803,-7.71861,31600000,,960000000,NGC 3115,Sextans,,Emsellem+1999 MNRAS 303 495; Kormendy & Ho 2013 ARA&A 51 511
+NGC 3842 nucleus,smbh,176.00894,19.94981,320000000,,9.7e9,NGC 3842,Leo,Brightest galaxy of the Leo cluster (Abell 1367),McConnell+2011 Nature 480 215
+NGC 1600 nucleus,smbh,67.91596,-5.08619,209000000,,1.7e10,NGC 1600,Eridanus,Isolated giant elliptical,Thomas+2016 Nature 532 340
+Abell 1201 BCG,smbh,168.2267,13.4356,,0.169,3.27e10,Abell 1201 brightest cluster galaxy,Leo,Mass measured by strong gravitational lensing,Nightingale+2023 MNRAS 521 3298
+NGC 4151 nucleus,smbh,182.63575,39.40584,52000000,,4.57e7,NGC 4151,Canes Venatici,Bright nearby Seyfert; reverberation-mapped,Bentz+2006 ApJ 651 775
+Circinus nucleus,smbh,213.29146,-65.33922,13700000,,1.7e6,Circinus Galaxy,Circinus,Water-maser disc,Greenhill+2003 ApJ 590 162
+SDSS J0100+2802,smbh,15.05425,28.04050,,6.30,1.2e10,quasar host,Pisces,Most massive known black hole at z > 6,Wu+2015 Nature 518 512
+ULAS J1342+0928,smbh,205.53375,9.47739,,7.54,8e8,quasar host,Bootes,Quasar seen 690 million years after the Big Bang,Banados+2018 Nature 553 473
+J0313-1806,smbh,48.43267,-18.11011,,7.64,1.6e9,quasar host,Eridanus,Most distant known quasar,Wang+2021 ApJL 907 L1
+UHZ1,smbh,3.56708,-30.37783,,10.07,4e7,UHZ1,Sculptor,X-ray quasar found behind the lensing cluster Abell 2744,Bogdan+2024 Nat Astron 8 126
+CEERS 1019,smbh,215.0354,52.8907,,8.679,9e6,CEERS 1019 (EGSY8p7),Bootes,Early black hole found by JWST,Larson+2023 ApJL 953 L29

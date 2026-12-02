@@ -1,0 +1,111 @@
+m,distance_ly,type,note
+1,6520,snr,Crab Nebula; SN 1054; 2.0+/-0.5 kpc
+2,38100,globular,Baumgardt & Vasiliev 2021
+3,33200,globular,Baumgardt & Vasiliev 2021
+4,6030,globular,Baumgardt & Vasiliev 2021
+5,24400,globular,Baumgardt & Vasiliev 2021
+6,1480,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+7,906,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+8,4080,nebula,Lagoon Nebula; cluster NGC 6530 at ~1.3 kpc
+9,27100,globular,Baumgardt & Vasiliev 2021
+10,16500,globular,Baumgardt & Vasiliev 2021
+11,7150,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+12,16700,globular,Baumgardt & Vasiliev 2021
+13,24200,globular,Baumgardt & Vasiliev 2021
+14,29800,globular,Baumgardt & Vasiliev 2021
+15,34900,globular,Baumgardt & Vasiliev 2021
+16,5680,nebula,Eagle Nebula; cluster NGC 6611 + HII region
+17,6460,nebula,Omega Nebula; maser parallax (Xu+2011)
+18,4880,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+19,27200,globular,Baumgardt & Vasiliev 2021
+20,4080,nebula,Trifid Nebula; distance uncertain (1.2-2.7 kpc in literature)
+21,3940,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+22,10800,globular,Baumgardt & Vasiliev 2021
+23,2360,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+24,10000,star_cloud,Sagittarius Star Cloud; ~10000 ly; spans a range of depth
+25,2110,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+26,5900,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+27,1270,planetary,Dumbbell Nebula; parallax 380-410 pc
+28,17500,globular,Baumgardt & Vasiliev 2021
+29,5600,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+30,27600,globular,Baumgardt & Vasiliev 2021
+31,2480000,galaxy,Andromeda; Cepheids (Li+2021)
+32,2480000,dwarf,compact elliptical; distance taken = M31
+33,2740000,galaxy,Triangulum; literature 0.80-0.97 Mpc
+34,1650,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+35,2810,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+36,3770,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+37,4690,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+38,3610,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+39,969,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+40,,double_star,Winnecke 4; optical double; components at different distances
+41,2350,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+42,1270,nebula,Orion Nebula; VLBA/Gaia ~390-410 pc (Kounkel+2017)
+43,1270,nebula,De Mairan's Nebula; part of Orion Nebula complex
+44,605,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+45,442,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+46,5160,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+47,1550,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+48,2470,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+49,54500000,galaxy,Virgo cluster; SBF (Mei+2007)
+50,3180,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+51,28000000,galaxy,Whirlpool; TRGB (McQuinn+2016)
+52,5220,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+53,60300,globular,Baumgardt & Vasiliev 2021
+54,85700,globular,Baumgardt & Vasiliev 2021; belongs to Sgr dSph
+55,17400,globular,Baumgardt & Vasiliev 2021
+56,34000,globular,Baumgardt & Vasiliev 2021
+57,2580,planetary,Ring Nebula; distance uncertain (0.7-0.8 kpc)
+58,62000000,galaxy,Virgo cluster; distance uncertain
+59,48600000,galaxy,Virgo cluster; SBF (Mei+2007)
+60,53800000,galaxy,Virgo cluster
+61,55400000,galaxy,Virgo cluster; PHANGS (Anand+2021)
+62,20900,globular,Baumgardt & Vasiliev 2021
+63,29400000,galaxy,Sunflower; TRGB
+64,14400000,galaxy,Black Eye; disputed: TRGB 4.4 vs older 5.3 Mpc
+65,36900000,galaxy,Leo Triplet; distance taken = M66
+66,36900000,galaxy,Leo Triplet; PHANGS (Anand+2021)
+67,2800,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+68,33900,globular,Baumgardt & Vasiliev 2021
+69,29000,globular,Baumgardt & Vasiliev 2021
+70,30500,globular,Baumgardt & Vasiliev 2021
+71,13000,globular,Baumgardt & Vasiliev 2021
+72,54300,globular,Baumgardt & Vasiliev 2021
+73,,asterism,four unrelated stars
+74,32100000,galaxy,Phantom Galaxy; PHANGS (Anand+2021)
+75,66900,globular,Baumgardt & Vasiliev 2021
+76,2540,planetary,Little Dumbbell; distance uncertain
+77,45700000,galaxy,Seyfert 2; disputed distance 10-14 Mpc
+78,1350,nebula,reflection nebula in Orion B
+79,42700,globular,Baumgardt & Vasiliev 2021
+80,33700,globular,Baumgardt & Vasiliev 2021
+81,11800000,galaxy,Bode's Galaxy; Cepheids
+82,11500000,galaxy,Cigar Galaxy; TRGB (Dalcanton+2009)
+83,15900000,galaxy,Southern Pinwheel; TRGB
+84,60200000,galaxy,Virgo cluster; SBF (Mei+2007)
+85,58300000,galaxy,Virgo cluster; SBF (Mei+2007)
+86,54900000,galaxy,Virgo cluster; SBF (Mei+2007)
+87,54800000,galaxy,Virgo A; EHT distance
+88,53800000,galaxy,Virgo cluster; cluster distance assumed
+89,51700000,galaxy,Virgo cluster; SBF (Mei+2007)
+90,53800000,galaxy,Virgo cluster; cluster distance assumed
+91,52200000,galaxy,Virgo cluster; Cepheids
+92,27700,globular,Baumgardt & Vasiliev 2021
+93,3270,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+94,15200000,galaxy,TRGB
+95,32500000,galaxy,Leo I group; PHANGS (Anand+2021)
+96,34200000,galaxy,Leo I group
+97,2020,planetary,Owl Nebula; distance uncertain
+98,53800000,galaxy,Virgo cluster; cluster distance assumed
+99,42700000,galaxy,Virgo cluster; literature 13-16 Mpc
+100,49600000,galaxy,Virgo cluster; Cepheids
+101,21900000,galaxy,Pinwheel; Cepheids
+102,49900000,galaxy,assumed NGC 5866 (identity debated); SBF
+103,8110,open,Gaia DR2 mean cluster parallax (Cantat-Gaudin+2020)
+104,31100000,galaxy,Sombrero; TRGB (McQuinn+2016)
+105,33600000,galaxy,Leo I group
+106,24700000,galaxy,NGC 4258; maser geometric distance (Reid+2019)
+107,18300,globular,Baumgardt & Vasiliev 2021
+108,35900000,galaxy,distance uncertain (literature 28-46 Mly)
+109,65200000,galaxy,Ursa Major cluster; distance uncertain (55-84 Mly)
+110,2690000,dwarf,dwarf elliptical NGC 205 (McConnachie 2012)

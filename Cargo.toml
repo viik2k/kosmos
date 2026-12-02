@@ -1,0 +1,17 @@
+[package]
+name = "kosmos"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bevy = { version = "0.16.1", default-features = false, features = ["std", "async_executor", "multi_threaded", "bevy_asset", "bevy_color", "bevy_core_pipeline", "bevy_gizmos", "bevy_log", "bevy_pbr", "bevy_render", "bevy_window", "bevy_winit", "png", "tonemapping_luts", "x11", "wayland"] }
+bevy_egui = "0.34.1"
+csv = "1.3"
+serde_json = "1"
+
+# Catalog parsing is slow in debug; optimise deps even in dev builds.
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+debug = false

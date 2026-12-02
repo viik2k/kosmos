@@ -1,0 +1,77 @@
+id,name,ra_deg,dec_deg,distance_ly,diameter_ly,type,note,vmag
+LMC,Large Magellanic Cloud,80.89375,-69.75611,162000,32000,dwarf,Magellanic spiral; distance Pietrzynski+2019; McConnachie 2012,0.4
+SMC,Small Magellanic Cloud,13.18667,-72.82861,204000,19000,dwarf,distance Graczyk+2020; McConnachie 2012,2.2
+Sgr dSph,Sagittarius Dwarf Spheroidal,283.83125,-30.54528,84800,17000,dwarf,tidally disrupting; stream wraps the sky; diameter = 2x half-light radius; McConnachie 2012,3.6
+Fornax dSph,Fornax Dwarf,39.99708,-34.44917,479000,4600,dwarf,diameter = 2x half-light radius; McConnachie 2012,7.4
+Sculptor dSph,Sculptor Dwarf,15.03917,-33.70917,280000,1800,dwarf,diameter = 2x half-light radius; McConnachie 2012,8.6
+Draco dSph,Draco Dwarf,260.05167,57.91528,248000,1400,dwarf,diameter = 2x half-light radius; McConnachie 2012,10.6
+UMi dSph,Ursa Minor Dwarf,227.28542,67.22250,248000,1200,dwarf,diameter = 2x half-light radius; McConnachie 2012,10.6
+Carina dSph,Carina Dwarf,100.40292,-50.96611,342000,1600,dwarf,diameter = 2x half-light radius; McConnachie 2012,11
+Sextans dSph,Sextans Dwarf,153.26250,-1.61472,280000,4500,dwarf,diameter = 2x half-light radius; McConnachie 2012,10.4
+Leo I,Leo I Dwarf,152.11708,12.30639,828000,1600,dwarf,diameter = 2x half-light radius; McConnachie 2012,10
+Leo II,Leo II Dwarf,168.37000,22.15167,760000,1100,dwarf,diameter = 2x half-light radius; McConnachie 2012,12
+Bootes I,Bootes I Dwarf,210.02500,14.50000,215000,1600,dwarf,ultra-faint; diameter = 2x half-light radius; McConnachie 2012,12.8
+NGC 6822,Barnard's Galaxy,296.23583,-14.78917,1500000,2300,dwarf,dwarf irregular; diameter = 2x half-light radius; McConnachie 2012,8.1
+IC 1613,IC 1613,16.19917,2.11778,2460000,9800,dwarf,dwarf irregular; diameter = 2x half-light radius; McConnachie 2012,9.2
+WLM,Wolf-Lundmark-Melotte,0.49250,-15.46083,3040000,14000,dwarf,dwarf irregular; diameter = 2x half-light radius; McConnachie 2012,10.6
+IC 10,IC 10,5.07208,59.30389,2590000,4000,dwarf,starburst dwarf irregular; heavily reddened; diameter = 2x half-light radius; McConnachie 2012,9.5
+Sextans A,Sextans A,152.75333,-4.69278,4670000,6700,dwarf,dwarf irregular; diameter = 2x half-light radius; McConnachie 2012,11.5
+Sextans B,Sextans B,150.00042,5.33222,4650000,2900,dwarf,dwarf irregular; diameter = 2x half-light radius; McConnachie 2012,11.3
+Leo T,Leo T,143.72250,17.05139,1360000,780,dwarf,ultra-faint; gas-rich; diameter = 2x half-light radius; McConnachie 2012,15.1
+Antlia 2,Antlia 2 Dwarf,143.88680,-36.76730,431000,19000,dwarf,ultra-diffuse; M_V=-9.0; diameter = 2x half-light radius; Torrealba+2019,
+Crater 2,Crater 2 Dwarf,177.31000,-18.41300,383000,7000,dwarf,ultra-diffuse; M_V=-8.2; diameter = 2x half-light radius; Torrealba+2016,
+NGC 3372,Carina Nebula,161.25929,-59.69994,7660,260,nebula,contains Eta Carinae; Gaia distance ~2.35 kpc,1
+NGC 2070,Tarantula Nebula,84.67500,-69.10000,162000,600,nebula,in LMC; bright region; faint extent larger,8
+NGC 7293,Helix Nebula,337.41061,-20.83715,652,5,planetary,nearest bright PN; parallax ~200-215 pc,7.6
+NGC 6543,Cat's Eye Nebula,269.63918,66.63299,3260,0.4,planetary,distance uncertain (1.0-1.5 kpc); bright core; halo ~6 ly,8.1
+NGC 2237,Rosette Nebula,98.04500,4.91389,5050,130,nebula,coords/distance of central cluster NGC 2244 (Cantat-Gaudin+2020),9
+NGC 7000,North America Nebula,314.69583,44.33000,2590,90,nebula,Gaia distance (Kuhn+2020),4
+Cygnus Loop,Veil Nebula,312.75000,30.66667,2400,120,snr,Gaia distance (Fesen+2018),7
+NGC 5139,Omega Centauri,201.69700,-47.47947,17700,150,globular,largest MW globular; likely stripped dwarf nucleus; Vt Harris; dist Baumgardt & Vasiliev 2021,3.68
+NGC 104,47 Tucanae,6.02233,-72.08144,14700,120,globular,Vt Harris; dist Baumgardt & Vasiliev 2021,3.95
+NGC 869,h Persei (Double Cluster),34.74083,57.13389,7620,70,open,Double Cluster west; Cantat-Gaudin+2020,3.7
+NGC 884,chi Persei (Double Cluster),35.58417,57.14889,7640,70,open,Double Cluster east; Cantat-Gaudin+2020,3.8
+B33,Horsehead Nebula,85.24583,-2.45833,1380,3.5,nebula,dark nebula against IC 434; Orion B,
+NGC 2392,Eskimo Nebula,112.29486,20.91180,5220,1.2,planetary,distance uncertain (1.3-2 kpc),
+NGC 3132,Southern Ring Nebula,151.75736,-40.43643,2450,1,planetary,JWST early release target; distance ~0.75 kpc,9.87
+NGC 7635,Bubble Nebula,350.20125,61.20167,8810,7,nebula,blown by O star BD+60 2522; distance uncertain (2.4-3 kpc),10
+Pillars,Pillars of Creation,274.71250,-13.83333,5680,4,nebula,in M16 (Eagle Nebula); tallest pillar ~4 ly,
+NGC 253,Sculptor Galaxy,11.88806,-25.28880,11400000,90000,galaxy,starburst; literature 3.5-3.9 Mpc,7.1
+NGC 5128,Centaurus A,201.36506,-43.01911,12400000,60000,galaxy,radio galaxy; Harris+2010,6.84
+NGC 6302,Butterfly Nebula,258.43540,-37.10310,3260,3,planetary,distance uncertain (~1 kpc),
+NGC 2264,Christmas Tree Cluster / Cone Nebula,100.21708,9.87694,2360,25,open,cluster + nebula; Cantat-Gaudin+2020,3.9
+Mel 25,Hyades,66.75,15.87,153,60,open,Nearest open cluster to the Sun; ~625 Myr old (Gaia DR2),0.5
+Mel 20,Alpha Persei Cluster,52.0,49.0,570,,open,Young cluster around Mirfak (Gaia DR2),1.2
+Mel 111,Coma Star Cluster,186.0,25.85,280,,open,Sparse nearby cluster that gave Coma Berenices its name,1.8
+NGC 3532,Wishing Well Cluster,166.41,-58.75,1590,,open,,3.0
+IC 2602,Southern Pleiades,160.61,-64.40,486,,open,Brightest member is Theta Carinae,1.9
+IC 2391,Omicron Velorum Cluster,130.13,-53.03,490,,open,,2.5
+NGC 4755,Jewel Box,193.40,-60.37,6400,,open,Contrasting blue supergiants and one red supergiant,4.2
+NGC 2516,Southern Beehive,119.52,-60.75,1330,,open,,3.8
+NGC 6397,NGC 6397,265.175,-53.674,7800,,globular,One of the two nearest globular clusters,5.7
+NGC 6752,NGC 6752,287.717,-59.985,13000,,globular,,5.4
+Cas A,Cassiopeia A,350.85,58.815,11000,10,snr,Youngest known Galactic supernova remnant; its light reached Earth around 1680,
+SN 1987A,SN 1987A,83.866,-69.270,168000,1.4,snr,Nearest supernova seen since 1604 — in the Large Magellanic Cloud; first detected by its neutrinos,
+Vela SNR,Vela Supernova Remnant,128.5,-45.83,815,110,snr,About 11000 years old; contains the Vela pulsar,
+Tycho SNR,Tycho's Supernova Remnant,6.34,64.14,8000,20,snr,SN 1572 recorded by Tycho Brahe; a Type Ia supernova,
+Kepler SNR,Kepler's Supernova Remnant,262.67,-21.49,20000,14,snr,SN 1604 — the last supernova in the Milky Way seen with the naked eye,
+Barnard's Loop,Barnard's Loop,85.0,-1.0,1440,300,nebula,Arc of the Orion–Eridanus superbubble,
+Rho Oph,Rho Ophiuchi Cloud Complex,246.4,-23.45,450,,nebula,Nearest star-forming region to the Sun,
+NGC 300,NGC 300,13.723,-37.684,6070000,94000,galaxy,Sculptor Group spiral,8.1
+NGC 55,NGC 55,3.723,-39.197,6500000,70000,galaxy,Edge-on Magellanic-type spiral in the Sculptor Group,7.9
+NGC 2403,NGC 2403,114.214,65.603,10400000,50000,galaxy,Spiral on the outskirts of the M81 Group,8.9
+IC 342,Hidden Galaxy,56.702,68.096,10700000,75000,galaxy,Bright spiral dimmed by dust in the Milky Way's disc,9.1
+NGC 6946,Fireworks Galaxy,308.718,60.154,25200000,40000,galaxy,Ten supernovae observed since 1917,8.8
+NGC 4945,NGC 4945,196.364,-49.468,12300000,,galaxy,Seyfert spiral in the Centaurus A group,9.3
+Circinus,Circinus Galaxy,213.291,-65.339,13700000,30000,galaxy,Seyfert galaxy hidden behind the Milky Way's disc,
+NGC 7793,NGC 7793,359.458,-32.591,12700000,,galaxy,Flocculent spiral in the Sculptor Group,9.3
+NGC 247,NGC 247,11.786,-20.760,11100000,,galaxy,Sculptor Group spiral,9.1
+NGC 4449,NGC 4449,187.046,44.094,12500000,,dwarf,Magellanic-type starburst,9.6
+NGC 4631,Whale Galaxy,190.533,32.541,24000000,,galaxy,Edge-on spiral interacting with NGC 4656,9.2
+NGC 891,NGC 891,35.639,42.349,30000000,,galaxy,Edge-on spiral with a prominent dust lane,9.9
+NGC 4565,Needle Galaxy,189.087,25.988,40000000,,galaxy,Edge-on spiral,9.6
+NGC 7331,NGC 7331,339.267,34.416,47900000,,galaxy,Often called a Milky Way twin,9.5
+Maffei 1,Maffei 1,39.148,59.655,9300000,75000,galaxy,Giant elliptical hidden behind the Milky Way; discovered in infrared in 1968,
+NGC 1313,NGC 1313,49.567,-66.498,14000000,,galaxy,Barred starburst spiral,9.2
+ESO 350-40,Cartwheel Galaxy,9.4213,-33.7164,430000000,150000,galaxy,Ring galaxy formed by a head-on collision (z = 0.030),15.2
+JADES-GS-z14-0,JADES-GS-z14-0,53.08294,-27.85563,33800000000,1700,galaxy,One of the most distant confirmed galaxies (z = 14.32; Carniani+2024) — seen 290 million years after the Big Bang; magnitude is near-infrared AB,28.8

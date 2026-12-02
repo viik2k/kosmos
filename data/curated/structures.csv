@@ -1,0 +1,30 @@
+name,kind,ra_deg,dec_deg,distance_ly,radius_ly,note
+Local Group,group,10.6846,41.2689,1240000,3260000,barycentre roughly halfway to M31 (depends on MW/M31 mass ratio); radius = zero-velocity surface ~1 Mpc
+M81 Group,group,148.8882,69.0653,11800000,978000,centred on M81; radius approx
+Virgo Cluster,cluster,187.7059,12.3911,53800000,5060000,centred on M87; radius ~ virial
+Fornax Cluster,cluster,54.6212,-35.4507,65200000,2280000,centred on NGC 1399; SBF distance (Blakeslee+2009)
+Coma Cluster,cluster,194.9529,27.9806,332000000,6520000,z=0.0231; comoving distance from z (Planck18 H0=67.7 Om=0.31); Abell 1656; radius ~ r200
+Perseus Cluster,cluster,49.9507,41.5117,258000000,5870000,z=0.0179; comoving distance from z (Planck18 H0=67.7 Om=0.31); Abell 426; centred on NGC 1275; radius ~ r200
+Centaurus Cluster,cluster,192.2053,-41.3108,164000000,4240000,z=0.0114; comoving distance from z (Planck18 H0=67.7 Om=0.31); Abell 3526; centred on NGC 4696; radius approx
+Hydra Cluster,cluster,159.1783,-27.5283,182000000,4890000,z=0.0126; comoving distance from z (Planck18 H0=67.7 Om=0.31); Abell 1060; centred on NGC 3311; radius approx
+Norma Cluster,cluster,243.7658,-60.9072,226000000,6520000,z=0.0157; comoving distance from z (Planck18 H0=67.7 Om=0.31); Abell 3627; near the Great Attractor; behind the Galactic plane
+Hercules Cluster,cluster,241.3125,17.7486,526000000,4890000,z=0.0367; comoving distance from z (Planck18 H0=67.7 Om=0.31); Abell 2151; radius approx
+Abell 2029,cluster,227.7337,5.7447,1100000000,6200000,z=0.0773; comoving distance from z (Planck18 H0=67.7 Om=0.31); one of the most massive nearby clusters; radius ~ r200
+Great Attractor,supercluster,199.6497,-53.6571,209000000,65200000,z=0.0145; comoving distance from z (Planck18 H0=67.7 Om=0.31); gravitational anomaly (Lynden-Bell+1988 l=307 b=+9 cz~4350 km/s); position and size approximate
+Shapley Supercluster,supercluster,201.9896,-31.4956,686000000,81500000,z=0.048; comoving distance from z (Planck18 H0=67.7 Om=0.31); centred on Abell 3558; most massive concentration within ~1 Gly; radius approx
+Perseus-Pisces Supercluster,supercluster,28.1917,36.1517,235000000,130000000,z=0.0163; comoving distance from z (Planck18 H0=67.7 Om=0.31); filament from Perseus cluster to Pisces; centred on Abell 262; radius approx
+Laniakea Supercluster (centre),supercluster,199.6497,-53.6571,209000000,261000000,z=0.0145; comoving distance from z (Planck18 H0=67.7 Om=0.31); basin of attraction (Tully+2014); centre taken at the Great Attractor; ~520 Mly across
+Local (Virgo) Supercluster,supercluster,187.7059,12.3911,53800000,53800000,centred on Virgo cluster; ~110 Mly across; now a lobe of Laniakea
+Coma Supercluster,supercluster,185.5500,23.8600,323000000,48900000,z=0.0225; comoving distance from z (Planck18 H0=67.7 Om=0.31); Coma + Abell 1367; centre is their midpoint; part of CfA2 Great Wall
+Horologium-Reticulum Supercluster,supercluster,50.0000,-50.0000,897000000,274000000,z=0.063; comoving distance from z (Planck18 H0=67.7 Om=0.31); ~550 Mly across; centre approximate
+Corona Borealis Supercluster,supercluster,231.0000,29.5000,995000000,65200000,z=0.07; comoving distance from z (Planck18 H0=67.7 Om=0.31); Abell 2061/2065/2067/2089 etc; centre approximate
+Bootes Void,void,222.5000,46.0000,742000000,163000000,z=0.052; comoving distance from z (Planck18 H0=67.7 Om=0.31); ~330 Mly across (Kirshner+1981)
+Local Void,void,279.5000,18.0000,97800000,81500000,borders the Local Group; centre and size rough (Tully+2008)
+Eridanus Supervoid (CMB Cold Spot),void,48.2999,-20.4373,3010000000,1060000000,z=0.22; comoving distance from z (Planck18 H0=67.7 Om=0.31); disputed: supervoid R=220/h Mpc at z~0.22 (Szapudi+2015) toward the CMB Cold Spot; later work finds it cannot explain the Cold Spot
+Sloan Great Wall,wall,187.5000,0.0000,1040000000,685000000,z=0.073; comoving distance from z (Planck18 H0=67.7 Om=0.31); ~1.37 Gly long (Gott+2005); radius = half-length; centroid approximate
+CfA2 Great Wall,wall,195.0000,29.5000,359000000,251000000,z=0.025; comoving distance from z (Planck18 H0=67.7 Om=0.31); ~500 Mly long (Geller & Huchra 1989); radius = half-length; centroid approximate
+Hercules-Corona Borealis Great Wall,wall,255.0000,27.7500,16600000000,4990000000,z=1.85; comoving distance from z (Planck18 H0=67.7 Om=0.31); disputed: GRB clustering at z~1.6-2.1 (Horvath+2014); ~10 Gly long; radius = half-length
+Bullet Cluster,cluster,104.65,-55.95,3970000000,3000000,Colliding clusters whose lensing map separates dark matter from hot gas (z = 0.296)
+El Gordo,cluster,15.74,-49.25,9980000000,6000000,Most massive known cluster at its distance (~2e15 solar masses; z = 0.87)
+Abell 1689,cluster,197.873,-1.341,2530000000,5000000,One of the strongest gravitational lenses known (z = 0.183)
+Abell 2744,cluster,3.586,-30.40,4120000000,5000000,Pandora's Cluster; a JWST deep field (z = 0.308)

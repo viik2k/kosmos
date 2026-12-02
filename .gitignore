@@ -1,0 +1,6 @@
+/target
+/screenshots
+/shots
+# Catalogs fetched by fetch_data.sh (2MRS must not be redistributed)
+/data/*
+!/data/curated/
